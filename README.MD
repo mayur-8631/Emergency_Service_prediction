@@ -134,7 +134,7 @@ After prediction, the application displays:
 Clone the repository
 
 ```bash
-git clone https://github.com/mayur-8631/Emergency_Service_Prediction.git
+git clone https://github.com/mayur-8631/Emergency_Service_prediction/edit/main
 ```
 
 Go to the project folder
